@@ -1,708 +1,230 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jamal Al Badarin - Football Player & Coach</title>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shreyas Rajaram | International Pickleball Player</title>
 
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Football Coaching Portfolio</title>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css"
-    />
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 
-    <link rel="stylesheet" href="styles/base.css" />
-    <link rel="stylesheet" href="styles/components.css" />
-    <link rel="stylesheet" href="styles/header.css" />
-    <link rel="stylesheet" href="styles/hero-section.css" />
-    <link rel="stylesheet" href="styles/about-section.css" />
-    <link rel="stylesheet" href="styles/achievements-section.css" />
-    <link rel="stylesheet" href="styles/experience-section.css" />
-    <link rel="stylesheet" href="styles/contact-section.css" />
-    <link rel="stylesheet" href="styles/footer.css" />
-  </head>
-  <body>
-    <!-- Header -->
-    <header>
-      <div class="logo">JAMAL AL BADARIN</div>
-      <nav id="nav-menu">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <h1 class="logo">SHREYAS RAJARAM</h1>
+  <nav class="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h2>Shreyas <span>Rajaram</span></h2>
+    <p>
+      International Pickleball Player from Pune, Maharashtra.  
+      Represented <strong>India</strong> at national and international tournaments.
+    </p>
+    <a href="#achievements" class="btn">View Achievements</a>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+  <div class="about-card">
+    <h3>About Me</h3>
+    <p>
+      I am a pickleball player with extensive experience at various competitive tournaments.
+      I started my pickleball journey in 2021 and have competed in regional, national,
+      and international events, earning multiple podium finishes through consistent
+      performance, strategic play, and high-level athleticism.
+    </p>
+  </div>
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+<section id="achievements" class="section">
+  <h3 class="section-heading">Major Achievements</h3>
+
+  <!-- ===== 2025 ===== -->
+  <div class="year-section">
+    <h4 class="year-title">2025</h4>
+    <div class="achievement-grid">
+
+      <div class="achievement-card">
+        <h5>Hyderabad Open</h5>
         <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#achievements">Achievements</a></li>
-          <li><a href="#coach-experience">Coach Experience</a></li>
-          <li><a href="#player-experience">Player Experience</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li>🥇 U18 Mixed Doubles</li>
+          <li>🥉 U18 Doubles</li>
+          <li>🥉 Advanced Singles</li>
+          <li>🥉 Advanced Doubles</li>
         </ul>
-      </nav>
-      <div class="menu-toggle" id="menu-toggle">
-        <div class="bar"></div>
-        <div class="bar"></div>
-        <div class="bar"></div>
       </div>
-    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-      <div class="hero-content">
-        <h1>Welcome to My Football Portfolio</h1>
-        <p>Discover my journey and achievements in football.</p>
-        <a href="#about" class="btn">Learn More</a>
+      <div class="achievement-card">
+        <h5>Vidharbha Open</h5>
+        <ul>
+          <li>🥈 U19 Singles</li>
+          <li>🥈 U19 Doubles</li>
+        </ul>
       </div>
-    </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-      <h2>About Me</h2>
-      <div class="about-content">
-        <img
-          src="images/rozi-point-up.jpg"
-          alt="About Me"
-          data-animate="fade-in-left"
-        />
-        <p data-animate="fade-in-right">
-          <b>Jamal Al Badarin</b> is a dedicated 21-year-old football player who
-          is also actively involved in the coaching process of his team.
-          Ambitious, coachable, and always puts the team first.
-        </p>
+      <div class="achievement-card">
+        <h5>Khasdar Mohatsav</h5>
+        <ul>
+          <li>🥇 Open Singles</li>
+          <li>🥇 Open Doubles</li>
+          <li>🥇 U16 Singles</li>
+          <li>🥇 U16 Doubles</li>
+        </ul>
       </div>
-    </section>
 
-    <!-- Achievements Section -->
-    <section id="achievements" class="achievements">
-      <h2>Achievements</h2>
-      <div class="gallery">
-        <!-- Achievement Item 1 -->
-        <div class="achievement-item">
-          <div class="card">
-            <div class="card-front">
-              <div class="achievement-icon">🏆</div>
-              <div class="achievement-info">
-                <h3>Champion of Bulgarian AFL Cup 2021</h3>
-              </div>
-            </div>
-            <div class="card-back">
-              <div class="additional-info">
-                <h4>More Details</h4>
-                <p>This was the team's first win in the Bulgarian AFL Cup.</p>
-                <a href="https://example.com/full-story" target="_blank"
-                  >Read Full Story</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Achievement Item 2 -->
-        <div class="achievement-item">
-          <div class="card">
-            <div class="card-front">
-              <div class="achievement-icon">🏆</div>
-              <div class="achievement-info">
-                <h3>Champion of Bulgaria 2017 (U14)</h3>
-              </div>
-            </div>
-            <div class="card-back">
-              <div class="additional-info">
-                <h4>More Details</h4>
-                <p>
-                  The U14 team dominated the league in 2017, showing exceptional
-                  skill.
-                </p>
-                <a href="https://example.com/full-story" target="_blank"
-                  >Read Full Story</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Achievement Item 3 -->
-        <div class="achievement-item">
-          <div class="card">
-            <div class="card-front">
-              <div class="achievement-icon">🥉</div>
-              <div class="achievement-info">
-                <h3>
-                  Arab Cup 2022 - 3rd place with Palestine U20 National Team
-                </h3>
-              </div>
-            </div>
-            <div class="card-back">
-              <div class="additional-info">
-                <h4>More Details</h4>
-                <p>
-                  A significant achievement, earning 3rd place in the Arab Cup
-                  with the U20 national team.
-                </p>
-                <a href="https://example.com/full-story" target="_blank"
-                  >Read Full Story</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Achievement Item 4 -->
-        <div class="achievement-item">
-          <div class="card">
-            <div class="card-front">
-              <div class="achievement-icon">🏆</div>
-              <div class="achievement-info">
-                <h3>
-                  x3 regional championships with 3 different teams
-                  <br />
-                  (Ludogorets U14 | Beroe U16 | Spartak 1919 U17)
-                </h3>
-              </div>
-            </div>
-            <div class="card-back">
-              <div class="additional-info">
-                <h4>More Details</h4>
-                <p>
-                  Achieved 3 regional championships with Ludogorets U14, Beroe
-                  U16, and Spartak 1919 U17.
-                </p>
-                <a href="https://example.com/full-story" target="_blank"
-                  >Read Full Story</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
+      <div class="achievement-card">
+        <h5>Satav Patil Foundation Tournament</h5>
+        <ul>
+          <li>🥉 Open Singles</li>
+          <li>🥇 Open Doubles</li>
+        </ul>
       </div>
-    </section>
 
-    <!-- Coach Experience Section -->
-    <section id="coach-experience" class="experience">
-      <h2>Coach Experience</h2>
-      <div class="gallery">
-        <!-- FC Rozova Dolina - 2024 -->
-        <div class="experience-item" data-year="2024" data-club="rozova-dolina">
-          <div class="experience-logo">
-            <img src="images/logos/rozova-dolina.png" alt="FC Rozova Dolina" />
-          </div>
-          <div class="experience-info">
-            <h3>FC Rozova Dolina</h3>
-            <p>Position: Semi-Pro Football Player & 1st Team Assistant Coach</p>
-            <p>January 2024 – Present</p>
-            <div class="experience-links">
-              <a href="https://www.facebook.com/fcrosevalley" target="_blank">
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-              <a
-                href="./pdfs/Coach-Contract_Jamal-Al-Badarin.pdf"
-                download="Coach-Contract_Jamal-Al-Badarin.pdf"
-              >
-                <i class="fa-solid fa-file"></i> Coach Contract
-              </a>
-              <a
-                href="./pdfs/Recommendation_Coach_Jamal-Al-Badarin.pdf"
-                download="Recommendation_Coach_Jamal-Al-Badarin.pdf"
-              >
-                <i class="fa-solid fa-file"></i> Recommendation Letter
-              </a>
-              <a
-                href="https://drive.google.com/drive/folders/1YM4asN4pOXbkSAPpPLZ5eLXHBidl4o7E?usp=sharing"
-                target="_blank"
-              >
-                <i class="fab fa-google-drive"></i> Coaching Work Portfolio
-              </a>
-            </div>
-          </div>
-        </div>
+    </div>
+  </div>
 
-        <!-- OFC Akademik Svishtov - 2023 -->
-        <div
-          class="experience-item"
-          data-year="2023"
-          data-club="akademik-svishtov"
-        >
-          <div class="experience-logo">
-            <img src="images/logos/svishtov.png" alt="OFC Akademik Svishtov" />
-          </div>
-          <div class="experience-info">
-            <h3>OFC Akademik Svishtov</h3>
-            <p>Position: Semi-Pro Football Player & 1st Team Assistant Coach</p>
-            <p>April 2023 – August 2023</p>
-            <p>Position: Head Coach – U19 & U17</p>
-            <p>Position: General Coordinator - U19-U15</p>
-            <div class="experience-links">
-              <a
-                href="https://www.facebook.com/akademiksvishtov.bg"
-                target="_blank"
-              >
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-              <a
-                href="https://drive.google.com/drive/folders/1df-2jDF9-Gx6x3qlTaK8BT2lPujlwtx4?usp=sharing"
-                target="_blank"
-              >
-                <i class="fab fa-google-drive"></i> Coaching Work Portfolio
-              </a>
-            </div>
-          </div>
-        </div>
+  <!-- ===== 2024 ===== -->
+  <div class="year-section">
+    <h4 class="year-title">2024</h4>
+    <div class="achievement-grid">
 
-        <!-- FC Rozova Dolina - 2022 -->
-        <div
-          class="experience-item"
-          data-year="2022"
-          data-club="rozova-dolina-2022"
-        >
-          <div class="experience-logo">
-            <img src="images/logos/rozova-dolina.png" alt="FC Rozova Dolina" />
-          </div>
-          <div class="experience-info">
-            <h3>FC Rozova Dolina</h3>
-            <p>Position: Semi-Pro Football Player & 1st Team Analyst</p>
-            <p>January 2022 – November 2022</p>
-            <div class="experience-links">
-              <a href="https://www.facebook.com/fcrosevalley" target="_blank">
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-              <a
-                href="https://drive.google.com/drive/folders/1_Tm-8h5YZJeGHjAre_OT1CmiriVMolKC?usp=sharing"
-                target="_blank"
-              >
-                <i class="fab fa-google-drive"></i> Analysis Work Portfolio
-              </a>
-              <div class="hidden-content" id="rozova-dolina-2022-content">
-                <p>
-                  Below you can see some of my portfolio. I made a video
-                  analysis against our opponents FC Levski Lom and FC Marek
-                  Dupnitsa during the tournament "Bulgarian AFL Cup". We played
-                  against FC Levski - Lom in the semi-finals - we won 2:0 and in
-                  the interview, made by
-                  <a
-                    href="https://sportal.bg/news-2021052616104860902"
-                    target="_blank"
-                    class="no-wrap"
-                    >Sportal.bg</a
-                  >, the coach and the captain of the team are saying that
-                  <b
-                    >we were very well prepared tactically for the game thanks
-                    to my analysis.</b
-                  >
-                </p>
-
-                <video controls>
-                  <source
-                    src="./images/analysis/video_sportal.mp4"
-                    type="video/mp4"
-                  />
-                  Your browser does not support the video tag.
-                </video>
-                <a
-                  href="https://drive.google.com/drive/folders/1TZJn9m4vGIY6eIoRr8PskdGbYrNhPd6V?usp=drive_link"
-                  target="_blank"
-                >
-                  <i class="fab fa-google-drive"></i> See the analysis
-                </a>
-                <hr />
-                <p class="marek-para">
-                  We played against FC Marek Dupnitsa in the final. Again, I
-                  made the analysis and the tactical preparation before the
-                  game. We won 3:2 and for the first time in the history of our
-                  club we are <b>winners of Bulgarian AFL Cup.</b>
-                </p>
-                <div class="marek-media">
-                  <img
-                    src="./images/analysis/marek_analysis.jpg"
-                    alt="analysis-photo"
-                    class="vertical-img"
-                  />
-                  <img
-                    src="./images/analysis/cup.jpg"
-                    alt="cup-winning-photo"
-                    class="cup-img"
-                  />
-                </div>
-                <a
-                  href="https://drive.google.com/drive/folders/14XJOFBMxTaS92z0jqoGk0MW5Er09VDgw?usp=sharing"
-                  target="_blank"
-                >
-                  <i class="fab fa-google-drive"></i> See the analysis
-                </a>
-              </div>
-
-              <button
-                class="show-more-btn"
-                onclick="toggleShowMore('rozova-dolina-2022-content', this)"
-              >
-                Show More
-              </button>
-            </div>
-          </div>
-        </div>
+      <div class="achievement-card">
+        <h5>National & Ranking</h5>
+        <ul>
+          <li>🥇 4th National Rankings – U16 Mixed Doubles (Pune)</li>
+          <li>🥈 4th National Ranking – U19 Boys Doubles</li>
+        </ul>
       </div>
-    </section>
 
-    <!-- Player Experience Section -->
-    <section id="player-experience" class="experience">
-      <h2>Player Experience</h2>
-      <div class="gallery">
-        <!-- FC Rozova Dolina - 2024 -->
-        <div class="experience-item" data-year="2024" data-club="rozova-dolina">
-          <div class="experience-logo">
-            <img src="images/logos/rozova-dolina.png" alt="FC Rozova Dolina" />
-          </div>
-          <div class="experience-info">
-            <h3>FC Rozova Dolina</h3>
-            <p>Position: Semi-Pro Football Player & 1st Team Assistant Coach</p>
-            <p>January 2024 – Present</p>
-            <div class="experience-links">
-              <a href="https://www.facebook.com/fcrosevalley" target="_blank">
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-              <a
-                href="./pdf-word-files/Coach-Contract_Jamal-Al-Badarin.pdf"
-                download="Coach-Contract_Jamal-Al-Badarin.pdf"
-              >
-                <i class="fa-solid fa-file"></i> Coach Contract
-              </a>
-              <a
-                href="./pdf-word-files/Recommendation_Coach_Jamal-Al-Badarin.pdf"
-                download="Recommendation_Coach_Jamal-Al-Badarin.pdf"
-              >
-                <i class="fa-solid fa-file"></i> Recommendation Letter
-              </a>
-              <a
-                href="https://drive.google.com/drive/folders/1YM4asN4pOXbkSAPpPLZ5eLXHBidl4o7E?usp=sharing"
-                target="_blank"
-              >
-                <i class="fab fa-google-drive"></i> Coaching Work Portfolio
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- FC Shabab Al-Samu - 2023 -->
-        <div
-          class="experience-item"
-          data-year="2023"
-          data-club="shabab-al-samu"
-        >
-          <div class="experience-logo">
-            <img
-              src="images/logos/shabab-al-samu.png"
-              alt="FC Shabab Al-Samu"
-            />
-          </div>
-          <div class="experience-info">
-            <h3>FC Shabab Al-Samu</h3>
-            <p>Position: Professional Footballer</p>
-            <p>September 2023 – December 2023</p>
-            <div class="experience-links">
-              <a href="https://www.facebook.com/shabab.alsamou" target="_blank">
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- OFC Akademik Svishtov - 2023 -->
-        <div
-          class="experience-item"
-          data-year="2023"
-          data-club="akademik-svishtov"
-        >
-          <div class="experience-logo">
-            <img src="images/logos/svishtov.png" alt="OFC Akademik Svishtov" />
-          </div>
-          <div class="experience-info">
-            <h3>OFC Akademik Svishtov</h3>
-            <p>Position: Semi-Pro Football Player & 1st Team Assistant Coach</p>
-            <p>April 2023 – August 2023</p>
-            <p>Position: Head Coach – U19 & U17</p>
-            <p>Position: General Coordinator - U19-U15</p>
-            <div class="experience-links">
-              <a
-                href="https://www.facebook.com/akademiksvishtov.bg"
-                target="_blank"
-              >
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-              <a
-                href="https://drive.google.com/drive/folders/1df-2jDF9-Gx6x3qlTaK8BT2lPujlwtx4?usp=sharing"
-                target="_blank"
-              >
-                <i class="fab fa-google-drive"></i> Coaching Work Portfolio
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- SG Eintracht Mendig-Bell - 2022 -->
-        <div class="experience-item" data-year="2022" data-club="mendig-bell">
-          <div class="experience-logo">
-            <img
-              src="images/logos/mendig-bell.png"
-              alt="SG Eintracht Mendig-Bell"
-            />
-          </div>
-          <div class="experience-info">
-            <h3>SG Eintracht Mendig-Bell</h3>
-            <p>Position: Semi-Professional Footballer – Senior Team</p>
-            <p>December 2022 – April 2023</p>
-            <div class="experience-links">
-              <a
-                href="https://www.facebook.com/SGEintrachtMendigBell"
-                target="_blank"
-              >
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- FC Rozova Dolina - 2022 -->
-        <div
-          class="experience-item"
-          data-year="2022"
-          data-club="rozova-dolina-2022"
-        >
-          <div class="experience-logo">
-            <img src="images/logos/rozova-dolina.png" alt="FC Rozova Dolina" />
-          </div>
-          <div class="experience-info">
-            <h3>FC Rozova Dolina</h3>
-            <p>Position: Semi-Pro Football Player & 1st Team Analyst</p>
-            <p>January 2022 – November 2022</p>
-            <div class="experience-links">
-              <a href="https://www.facebook.com/fcrosevalley" target="_blank">
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-              <a href="#coach-experience" class="related-coaching-link">
-                <i class="fas fa-arrow-right"></i> See my work as an analyst at
-                this club in the coaching section
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- FC Pirin II - 2021 -->
-        <div class="experience-item" data-year="2021" data-club="pirin-ii">
-          <div class="experience-logo">
-            <img
-              src="images/logos/FC_Pirin_Blagoevgrad.png"
-              alt="FC Pirin II"
-            />
-          </div>
-          <div class="experience-info">
-            <h3>FC Pirin II</h3>
-            <p>Position: Footballer Player – Senior Team</p>
-            <p>August 2021 – December 2021</p>
-            <div class="experience-links">
-              <a
-                href="https://www.facebook.com/OfkPirinEoodBlagoevgrad"
-                target="_blank"
-              >
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- FC Rozova Dolina - 2021 -->
-        <div
-          class="experience-item"
-          data-year="2021"
-          data-club="rozova-dolina-2021"
-        >
-          <div class="experience-logo">
-            <img src="images/logos/rozova-dolina.png" alt="FC Rozova Dolina" />
-          </div>
-          <div class="experience-info">
-            <h3>FC Rozova Dolina</h3>
-            <p>Position: Footballer Player – Senior Team</p>
-            <p>February 2021 – August 2021</p>
-            <div class="experience-links">
-              <a href="https://www.facebook.com/fcrosevalley" target="_blank">
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- POFC Botev II - 2021 -->
-        <div class="experience-item" data-year="2021" data-club="botev-ii">
-          <div class="experience-logo">
-            <img
-              src="images/logos/Botev_Vratsa_crest.png"
-              alt="POFC Botev II"
-            />
-          </div>
-          <div class="experience-info">
-            <h3>POFC Botev II</h3>
-            <p>Position: Footballer Player – Senior Team</p>
-            <p>January 2021 – February 2021</p>
-            <div class="experience-links">
-              <a
-                href="https://www.facebook.com/BotevVratzaOfficial"
-                target="_blank"
-              >
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- FC Pirin - U19 -->
-        <div class="experience-item" data-year="2020" data-club="pirin-u19">
-          <div class="experience-logo">
-            <img
-              src="images/logos/FC_Pirin_Blagoevgrad.png"
-              alt="FC Pirin U19"
-            />
-          </div>
-          <div class="experience-info">
-            <h3>FC Pirin U19</h3>
-            <p>
-              Position: Football Player in Professional Academy – U19 (Elite
-              Group) Team
-            </p>
-            <p>June 2020 – January 2021</p>
-            <div class="experience-links">
-              <a
-                href="https://www.facebook.com/OfkPirinEoodBlagoevgrad"
-                target="_blank"
-              >
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- FC Spartak 1919 - 2019 -->
-        <div class="experience-item" data-year="2019" data-club="spartak-1919">
-          <div class="experience-logo">
-            <img src="images/logos/OFC_Spartak.png" alt="FC Spartak 1919" />
-          </div>
-          <div class="experience-info">
-            <h3>FC Spartak 1919</h3>
-            <p>Position: Academy Football Player – U17 Team</p>
-            <p>May 2019 – June 2020</p>
-            <div class="experience-links">
-              <a
-                href="https://www.facebook.com/pfcspartakpleven"
-                target="_blank"
-              >
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- PFC Beroe - 2017 -->
-        <div class="experience-item" data-year="2017" data-club="beroe">
-          <div class="experience-logo">
-            <img src="images/logos/BeroeLogo.png" alt="PFC Beroe" />
-          </div>
-          <div class="experience-info">
-            <h3>PFC Beroe</h3>
-            <p>
-              Position: Football Player in Professional Academy – U15 / U16 Team
-            </p>
-            <p>July 2017 – May 2019</p>
-            <div class="experience-links">
-              <a href="https://www.facebook.com/pfcberoeok" target="_blank">
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- PFC Ludogorets - 2016 -->
-        <div class="experience-item" data-year="2016" data-club="ludogorets">
-          <div class="experience-logo">
-            <img
-              src="images/logos/PFC_Ludogorets_Razgrad_logo.svg.png"
-              alt="PFC Ludogorets"
-            />
-          </div>
-          <div class="experience-info">
-            <h3>PFC Ludogorets</h3>
-            <p>Position: Football Player in Professional Academy – U14 Team</p>
-            <p>June 2016 – July 2017</p>
-            <div class="experience-links">
-              <a
-                href="https://www.facebook.com/pfcludogorets1945"
-                target="_blank"
-              >
-                <i class="fab fa-facebook"></i> Facebook Page
-              </a>
-            </div>
-          </div>
-        </div>
+      <div class="achievement-card">
+        <h5>International</h5>
+        <ul>
+          <li>🥈 Asian Open Junior Championship – Vietnam</li>
+        </ul>
       </div>
-    </section>
 
-    <!-- Gallery Section -->
-    <!-- <section id="gallery" class="gallery-section">
-      <h2>Gallery</h2>
-      <div class="gallery-grid">
+      <div class="achievement-card">
+        <h5>State & Open Events</h5>
+        <ul>
+          <li>🥇 Open - U16 Singles</li>
+          <li>🥇 Open - U16 Doubles</li>
+          <li>🥈 Mixed - U16 Doubles</li>
+        </ul>
       </div>
-    </section> -->
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-      <h2>Contact Me</h2>
-      <form id="contact-form" action="#" method="POST">
-        <input type="text" name="from_name" placeholder="Your Name" required />
-        <input
-          type="email"
-          name="from_email"
-          placeholder="Your Email"
-          required
-        />
-        <textarea name="message" placeholder="Your Message" required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
+    </div>
+  </div>
 
-      <div id="form-messages"></div>
-    </section>
+  <!-- ===== 2023 ===== -->
+  <div class="year-section">
+    <h4 class="year-title">2023</h4>
+    <div class="achievement-grid">
 
-    <!-- Footer -->
-    <footer>
-      <div class="social-media">
-        <a href="https://linkedin.com" target="_blank">
-          <i class="fab fa-linkedin"></i>
-        </a>
-        <a href="https://facebook.com" target="_blank">
-          <i class="fab fa-facebook-f"></i>
-        </a>
-        <a href="https://instagram.com" target="_blank">
-          <i class="fab fa-instagram"></i>
-        </a>
-        <a href="tel:+359888881476">
-          <i class="fas fa-phone"></i>
-        </a>
-        <a href="mailto:jamalalbadarin@gmail.com">
-          <i class="fas fa-envelope"></i>
-        </a>
+      <div class="achievement-card">
+        <h5>National Championships</h5>
+        <ul>
+          <li>🥇 7th National Championship – U16 Mixed Doubles</li>
+          <li>🥈 U16 Men Doubles</li>
+          <li>🥉 3rd National Ranking – Goa</li>
+        </ul>
       </div>
-      <p>
-        &copy; <span id="year"></span> Jamal Al Badarin - Football Portfolio.
-        All rights reserved.
-      </p>
-    </footer>
 
-    <script src="js/smoothScroll.js"></script>
-    <script src="js/toggleShowMore.js"></script>
-    <script src="js/header.js"></script>
-    <script src="js/hero-section.js"></script>
-    <script src="js/about-section.js"></script>
-    <script src="js/achievements-section.js"></script>
-    <script src="js/footer.js"></script>
-    <script src="js/contact-section.js"></script>
-    <script
-      type="text/javascript"
-      src="https://cdn.emailjs.com/dist/email.min.js"
-    ></script>
-    <script src="js/contact-section.js"></script>
-  </body>
+      <div class="achievement-card">
+        <h5>Maharashtra State</h5>
+        <ul>
+          <li>🥇 U16 Boys Doubles</li>
+          <li>🥇 U16 Mixed Doubles</li>
+        </ul>
+      </div>
+
+      <div class="achievement-card">
+        <h5>Open Tournaments</h5>
+        <ul>
+          <li>🥇 First Pune Open – U14 Singles</li>
+          <li>🥈 Open Singles</li>
+          <li>🥉 Monsoon Pickleball – U14 Mixed Doubles</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="gallery">
+  <h3 class="section-heading">Gallery</h3>
+
+  <div class="slider">
+    <div class="slides" id="slides">
+      <div class="slide"><img src="images/img13.jpeg"></div>
+      <div class="slide"><img src="images/Img1.jpeg"></div>
+      <div class="slide"><img src="images/img3.jpeg"></div>
+      <div class="slide"><img src="images/img4.jpeg"></div>
+      <div class="slide"><img src="images/img5.jpeg"></div>
+      <div class="slide"><img src="images/img6.jpeg"></div>
+      <div class="slide"><img src="images/img7.jpg"></div>
+      <div class="slide"><img src="images/img8.jpeg"></div>
+      <div class="slide"><img src="images/img2.jpg"></div>
+      <div class="slide"><img src="images/img9.jpeg"></div>
+     
+      <div class="slide"><img src="images/img11.jpeg"></div>
+      <div class="slide"><img src="images/img12.jpeg"></div>
+     
+      <div class="slide"><img src="images/img16.jpeg"></div>
+      <div class="slide"><img src="images/img17.jpeg"></div>
+      <div class="slide"><img src="images/img18.jpeg"></div>
+      <div class="slide"><img src="images/img20.jpeg"></div>
+      <div class="slide"><img src="images/img21.jpg"></div>
+      
+    </div>
+
+    <button class="slider-btn prev" onclick="moveSlide(-1)">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="slider-btn next" onclick="moveSlide(1)">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+</section>
+
+
+
+
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+  <h3>Contact - shreyaspb2009@gmail.com </h3>
+  <p>Sponsorships • Collaborations • Professional Inquiries</p>
+
+  <div class="socials">
+    <a href="mailto:shreyaspb2009@gmail.com"><i class="fas fa-envelope"></i></a>
+    <a href="https://www.instagram.com/shreyas___pb"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin"></i></a>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Shreyas Rajaram
+</footer>
+
+<script src="js/main.js"></script>
+</body>
 </html>
